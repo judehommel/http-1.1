@@ -7,18 +7,9 @@
 #define MAX_DATA_SIZE 1028
 
 typedef struct {
-    int size;
-    int count;
-    struct pollfd *pfds;
-    short int *past_revents;
-    size_t *reqs_size;
-    char **reqs;
-} conns_t;
-
-typedef struct {
-    char* method;
-    char* path;
-    char* protocolVersion;
+    char *method;
+    char *path;
+    char *protocolVersion;
 } start_line_t;
 
 typedef struct {
@@ -35,6 +26,15 @@ typedef struct {
     start_line_t *start_line;
     hash_map *headers; 
 } parsed_req_t;
+
+typedef struct {
+    int size;
+    int count;
+    struct pollfd *pfds;
+    size_t *reqs_size;
+    char **reqs;
+    parsed_req_t *parsed_reqs;
+} conns_t;
 
 void sigchld_handler(int s);
 void add_to_conns(conns_t *conns, int newfd);

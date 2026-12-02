@@ -107,6 +107,7 @@ int main() {
     conns->reqs = malloc(sizeof(*conns->reqs) * conns->size);
     // Allocate memory for array of length of requests
     conns->reqs_size = malloc(sizeof(*conns->reqs_size) * conns->size);
+    conns->parsed_reqs = malloc(sizeof(*conns->parsed_reqs) * conns->size);
 
     if (conns->pfds == NULL) {
         perror("mallocing pfds");
@@ -118,6 +119,10 @@ int main() {
     }
     if (conns->reqs_size == NULL) {
         perror("mallocing reqs_size");
+        exit(1);
+    }
+    if (conns->parsed_reqs == NULL) {
+        perror("mallocing parsed_reqs");
         exit(1);
     }
     
