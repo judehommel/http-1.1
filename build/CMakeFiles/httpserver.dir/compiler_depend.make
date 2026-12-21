@@ -309,54 +309,6 @@ CMakeFiles/httpserver.dir/src/utils.c.o: /home/judehommel/Projects/http-1.1/src/
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
 
-httpserver: /usr/lib/Scrt1.o \
-  /usr/lib/crti.o \
-  /usr/lib/crtn.o \
-  /usr/lib/libc.so \
-  /usr/lib/libgcc_s.so.1 \
-  /usr/lib/libm.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
-  /usr/lib/ld-linux-x86-64.so.2 \
-  /usr/lib/libc.so.6 \
-  /usr/lib/libc_nonshared.a \
-  /usr/lib/libm.so.6 \
-  /usr/lib/libmvec.so.1 \
-  CMakeFiles/httpserver.dir/src/dataFlowHandler.c.o \
-  CMakeFiles/httpserver.dir/src/main.c.o \
-  CMakeFiles/httpserver.dir/src/utils.c.o
-
-
-CMakeFiles/httpserver.dir/src/utils.c.o:
-
-CMakeFiles/httpserver.dir/src/dataFlowHandler.c.o:
-
-/usr/lib/libm.so.6:
-
-/usr/lib/libc_nonshared.a:
-
-/usr/lib/libc.so.6:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
-
-/usr/lib/libm.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so:
-
-/usr/lib/libc.so:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
 
@@ -428,8 +380,6 @@ CMakeFiles/httpserver.dir/src/dataFlowHandler.c.o:
 
 /usr/include/bits/types/struct_timespec.h:
 
-/usr/lib/crtn.o:
-
 /usr/include/bits/sigstksz.h:
 
 /usr/include/asm/socket.h:
@@ -476,11 +426,7 @@ CMakeFiles/httpserver.dir/src/dataFlowHandler.c.o:
 
 /usr/include/asm-generic/sockios.h:
 
-/usr/lib/libmvec.so.1:
-
 /home/judehommel/Projects/http-1.1/include/utils.h:
-
-/usr/lib/Scrt1.o:
 
 /usr/include/bits/types/timer_t.h:
 
@@ -500,13 +446,7 @@ CMakeFiles/httpserver.dir/src/dataFlowHandler.c.o:
 
 /usr/include/bits/byteswap.h:
 
-CMakeFiles/httpserver.dir/src/main.c.o:
-
-/usr/lib/libgcc_s.so.1:
-
 /usr/include/bits/confname.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o:
 
 /usr/include/bits/environments.h:
 
@@ -604,8 +544,6 @@ CMakeFiles/httpserver.dir/src/main.c.o:
 
 /usr/include/bits/types/struct_sigstack.h:
 
-/usr/lib/crti.o:
-
 /usr/include/bits/typesizes.h:
 
 /usr/include/bits/types/sig_atomic_t.h:
@@ -629,8 +567,6 @@ CMakeFiles/httpserver.dir/src/main.c.o:
 /usr/include/asm-generic/errno-base.h:
 
 /usr/include/asm-generic/errno.h:
-
-/usr/lib/ld-linux-x86-64.so.2:
 
 /usr/include/assert.h:
 
